@@ -1,4 +1,4 @@
-# AWSAN SULTAN ART — ASA v18
+# AWSAN SULTAN ART — ASA
 
 **A numbered art collection across 12 EVM networks, pegged to the price of gold, featuring five sequential global phases.**
 
