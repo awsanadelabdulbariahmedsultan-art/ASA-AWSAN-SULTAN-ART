@@ -26,7 +26,7 @@ Any attempt to deploy on the wrong network will fail immediately: the constructo
 
 | # | Network | `chainId` | Token Range | Gas Token (Deployment) | Price Oracle |
 |---|---|---|---|---|---|
-| 01 | Ethereum | 1 | `0 – 4,999` | ETH | Live Verified |
+| 01 | Robinhood Chain | **To be confirmed pre-deploy** | `0 – 4,999` | ETH | Manual Fallback |
 | 02 | Base | 8453 | `5,000 – 9,999` | ETH | Live Verified |
 | 03 | Arbitrum One | 42161 | `10,000 – 14,999` | ETH | Live Verified |
 | 04 | Optimism | 10 | `15,000 – 19,999` | ETH | Live Verified |
@@ -37,7 +37,7 @@ Any attempt to deploy on the wrong network will fail immediately: the constructo
 | 09 | Scroll | 534352 | `40,000 – 44,999` | ETH | Manual Fallback |
 | 10 | Blast | 81457 | `45,000 – 49,999` | ETH | Manual Fallback |
 | 11 | AIDB | **To be confirmed pre-deploy** | `50,000 – 54,999` | AIDB | Manual Fallback |
-| 12 | Robinhood Chain | **To be confirmed pre-deploy** | `55,000 – 59,999` | ETH | Manual Fallback |
+| 12 | Ethereum | 1 | `55,000 – 59,999` | ETH | Live Verified |
 
 - **"Live Verified":** The actual Chainlink address was called and returned a real-time price matching the market (ETH ≈ $1,478 · POL ≈ $0.062 · BNB ≈ $448 · AVAX ≈ $5.72).
 - **Scroll & Blast:** A valid oracle address was not verified, so it was left as zero, and the price operates via an updatable manual fallback. Once the correct address is known, update via `setNativeFeed(address)`.
@@ -182,7 +182,7 @@ npm install
 
 | # | الشبكة | chainId | نطاق الرموز | عملة الغاز (نشر العقد) | أوراكل السعر |
 |---|---|---|---|---|---|
-| 01 | Ethereum | 1 | `0 – 4,999` | ETH | موثّق حيّاً |
+| 01 | Robinhood Chain | **يُثبَّت قبل النشر** | `4,999 – 0` | ETH | احتياطي يدوي |
 | 02 | Base | 8453 | `5,000 – 9,999` | ETH | موثّق حيّاً |
 | 03 | Arbitrum One | 42161 | `10,000 – 14,999` | ETH | موثّق حيّاً |
 | 04 | Optimism | 10 | `15,000 – 19,999` | ETH | موثّق حيّاً |
@@ -193,7 +193,7 @@ npm install
 | 09 | Scroll | 534352 | `40,000 – 44,999` | ETH | احتياطي يدوي |
 | 10 | Blast | 81457 | `45,000 – 49,999` | ETH | احتياطي يدوي |
 | 11 | AIDB | **يُثبَّت قبل النشر** | `50,000 – 54,999` | AIDB | احتياطي يدوي |
-| 12 | Robinhood Chain | **يُثبَّت قبل النشر** | `55,000 – 59,999` | ETH | احتياطي يدوي |
+| 12 | Ethereum | 1 | `55,000 – 59,999` | ETH | موثّق حيّاً |
 
 - «موثّق حيّاً» = تم استدعاء عنوان Chainlink فعلياً وقراءة سعر حقيقي مطابق للسوق (ETH ≈ 1,478$ · POL ≈ 0.062$ · BNB ≈ 448$ · AVAX ≈ 5.72$).
 - Scroll و Blast: لم يُتحقّق من عنوان أوراكل صحيح، لذلك أُترك صفراً ويعمل السعر بالاحتياطي اليدوي القابل للتحديث. عند معرفة العنوان الصحيح: `setNativeFeed(address)`.
