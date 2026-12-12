@@ -9,10 +9,6 @@
 
 ---
 
-## 1. Architecture: One File or 12 Files?
-
-**12 files, one file per network — and this has been implemented.** The reason is purely technical: a smart contract exists on a single chain only, and one contract cannot operate across 12 networks. Using a single file to serve 12 networks meant deploying the same file 12 times with identical numbering, which caused token ID collisions in the older version.
-
 Each file is now **completely standalone** (no `import` statements or external libraries) and carries its own identity internally:
 
 | What You Verify | Function |
@@ -169,11 +165,6 @@ npm install
 - العقد: `AwsanSultanArtSovereign` (نفس الاسم في كل ملف، نسخة مستقلة لكل شبكة)
 
 ---
-
-## 1. الرد على سؤالك: ملف واحد أم 12 ملف؟
-
-**12 ملفاً، ملف لكل شبكة — وهذا ما تم تنفيذه.** السبب تقني بحت: العقد الذكي موجود على سلسلة واحدة فقط، ولا يمكن لعقد واحد أن يعمل على 12 شبكة. الملف الواحد الذي يخدم 12 شبكة هو ملف واحد يُنشر 12 مرة بأرقام متطابقة، وهذا ما كان يسبب تصادم الأرقام في النسخة القديمة.
-
 كل ملف الآن **مستقل تماماً** (لا `import` ولا مكتبات خارجية)، ويحمل هويته بالداخل:
 
 | ما تحقّق منه | الدالة |
