@@ -2,6 +2,15 @@
 
 **A numbered art collection across 12 EVM networks, pegged to the price of gold, featuring five sequential global phases.**
 
+
+---
+
+<p align="center">
+  <img src="./ASA 350x1400.png" alt="ASA 350x1400" width="1254" height="1254"/>
+</p>
+
+---
+
 - **Standard:** ERC-721A + ERC-2981 (Royalties) + `contractURI` (Collection Metadata)
 - **Version:** 18.0.0 · Solidity 0.8.28 · Optimized (200 runs) · Bytecode size **15,777–15,941 bytes** per network (Limit: 24,576)
 - **Networks:** 12 · **Supply:** 5,000 per network (60,000 total)
