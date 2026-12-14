@@ -6,7 +6,7 @@
 ---
 
 <p align="center">
-  <img src="./ASA 350x1400.png" alt="ASA 350x1400" width="1254" height="1254"/>
+  <img src="./ASA 350x1400.jpg" alt="ASA 350x1400" width="1254" height="1254"/>
 </p>
 
 ---
